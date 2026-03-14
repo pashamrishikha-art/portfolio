@@ -1,0 +1,53 @@
+.container
+{
+	text-align:center;
+	Background-color:rgb(52, 235, 146);
+	color:white;
+	font-family: 'Roboto',sans-serif;
+	display: flex;
+	flex-direction: column;
+	
+}
+.card
+{
+
+	width: 60vw;
+	background-color: rgb(235, 52, 52);
+	border-radius: 20px;
+	margin-left: 20vw;
+	padding: 1px;
+	margin-bottom: 9px;
+
+	
+}
+.book
+{
+	background-color: rgb(235, 52, 52);
+	width: 60vw; 
+	border-radius: 20px;
+	margin-left: 20vw;
+	padding: 1px;
+	margin-bottom:9px;
+
+
+}
+.pen
+{
+	background-color: rgb(235, 52, 52);
+	border-radius: 20px;
+	width: 60vw; 
+	margin-left: 20vw;
+	padding: 2px;
+	margin-bottom:9px;
+
+}
+.pencile
+{
+	background-color: rgb(235, 52, 52);
+	border-radius: 20px;
+	width: 60vw; 
+	margin-left: 20vw;
+	padding:2px;
+	margin-bottom:9px;
+
+}

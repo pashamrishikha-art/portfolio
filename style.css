@@ -1,0 +1,239 @@
+ * {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background-image: url(bgg.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 5%;
+}
+
+.hero-content {
+    width: 55%;
+}
+
+.hero h1 {
+    font-size: 48px;
+}
+
+
+.hero h3 {
+    margin: 10px 0;
+    font-weight: 400;
+}
+
+.hero p {
+    margin: 20px 0;
+    line-height: 1.6;
+}
+
+.contact span {
+    display: block;
+    margin: 8px 0;
+}
+
+.hero-img img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    border: 5px solid #fff;
+    animation: zoom 3s;
+}
+@keyframes zoom {
+  from {transform: scale(0.9);}
+  to {transform: scale(1);}
+}
+.fade-in
+{
+animation: fade 3s;
+}
+.slide-in
+{
+animation: slide 3s ;
+}
+@keyframes fade {
+  from {opacity:0;}
+  to {opacity:1;}
+}
+
+@keyframes slide {
+  from {transform: translateY(30px);}
+  to {transform: translateY(0);}
+}
+
+/* EDUCATION */
+.education {
+    padding: 60px 7%;
+    text-align: center;
+}
+
+.education h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.edu-cards {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.card {
+    background: rgba(154, 86, 121, 0.15);
+    border-radius: 20px;
+    padding: 20px;
+    width: 280px;
+    backdrop-filter: blur(10px);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 15px;
+    margin-top: 15px;
+}
+
+/* HOBBIES */
+.hobbies {
+    padding: 50px 10%;
+    text-align: center;
+}
+
+.hobby-list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.hobby-list div {
+    background: rgba(222, 109, 109, 0.504);
+    padding: 15px 25px;
+    border-radius: 30px;
+}
+
+/* CERTIFICATES */
+.certificates {
+    padding: 50px 10%;
+    text-align: center;
+}
+
+.cert-list {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.cert-list img {
+    width: 300px;
+    border-radius: 15px;
+}
+
+
+
+ nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(12px);
+    padding: 15px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #fff;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ffd6ff;
+}
+
+/* Smooth Scroll */
+html {
+    scroll-behavior: smooth;
+}
+.skills {
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.skills h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.skill-card {
+    background: rgba(251, 109, 251, 0.15);
+    backdrop-filter: blur(10px);
+    padding: 25px;
+    border-radius: 20px;
+    width: 220px;
+}
+
+.skill-card i {
+    font-size: 40px;
+    color: #6d5f6d;
+}
+
+.bar {
+    background: rgba(255,255,255,0.3);
+    height: 10px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+.bar span {
+    display: block;
+    height: 100%;
+    background: linear-gradient(90deg, #908b8d, #7a909c);
+    border-radius: 10px;
+}
+.div-contain
+{
+    background-color: hsl(150, 6%, 93%);
+    width: 90%;
+    height: 80%;
+    padding: 20px;
+    border-radius: 20px;
+}
+p{
+    font-size: medium;
+    font-weight: bold;
+    color: #322f30;
+}

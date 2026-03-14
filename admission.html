@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Admination form</title>
+        <link rel="stylesheet" href="form.css">
+    </head>
+    <body>
+        <form>
+            <h2> Student Adimission</h2>
+            <fieldset>
+                <legend>personal Details</legend>
+              <br>  <label> Full Name</label>
+                <input type="text" required auto placeholder="Enter Full Name">
+                <br><label> Email</label>
+                <input type="email" required placeholder="enter email">
+                <br><label>Password</label>
+                <input type="password" min="6" required placeholder="enter password">
+               <br> <label>Mobile Number </label>
+                <input type="tel" pattern="[0-9]{10}" required placeholder="enter Mobile number">
+               <br> <label>Date Of Birth</label>
+                <input type="date">
+               <br> <label>Age</label>
+                <input type="number" min="17" max="60" required >
+            </fieldset><br>
+            <fieldset>
+               <br> <legend> Academic details</legend>
+               <label>Course</label>
+                <select required> 
+                    <option name="">select</option>
+                    <option> B.teach</option>
+                    <option> BCA</option>
+                    <option>MCA</option>
+                    <option>Arts</option>
+                </select>
+               <br> <label>Branch</label>
+                <input type="text"  list="branches">
+                <datalist id="branches">
+                    <option>CSE</option>
+                    <option>ECE</option>
+                    <option>AI&DS</option>
+                </datalist>
+               <br> <label>Percentage</label>
+                <input type="range" min="35" max="100">
+                
+            </fieldset><br>
+            <fieldset> 
+                <legend> Preferences</legend>
+                <label>Gender</label>
+                <input type="radio" name="gender">Female
+                <input type="radio" name="gender">Male<br>
+               <br> <label>Languages Known</label>
+                <input type="checkbox">Telugu
+                <input type="checkbox">Hindi
+                <input type="checkbox">English<br>
+              <br>  <label>Submit Documents</label>
+                <input type="file">
+              <br>  <label>Feedback</label>
+                <textarea rows="5"></textarea><br>
+            </fieldset>
+           <br> <button>Submit</button>
+            <button>Cancel</button>
+
+            
+        </form>
+    </body>
+</html>

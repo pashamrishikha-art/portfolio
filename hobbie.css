@@ -1,0 +1,32 @@
+
+body{
+    background-image: url(bgg.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+button
+{
+    border-radius: 50px;
+    background-color: rgb(195, 216, 111);
+    padding: 10px;
+    margin: 10px;
+}
+h2{
+    font-size: small;
+    font-family: 'roboto',sans-serif;
+    font-weight: bold;
+    color: black;
+}
+.coding
+{
+    text-align: center;
+    justify-content: center;
+    margin-bottom: 10%;
+}
+img
+{
+    border-radius: 30px;
+    height: 30%;
+    width: 50%;
+}
